@@ -1,4 +1,4 @@
-## Prohject Documents
+## Project Documents
 Welcome to the ValorantVCT2023 wiki!
 
 [Project Proposal](https://github.com/nicharr-nn/ValorantVCT2023/wiki/Project-Proposal)
